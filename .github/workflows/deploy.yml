@@ -22,7 +22,7 @@ jobs:
     steps:
       - name: Download site bundle
         run: |
-          curl -fsSL -o site.zip "https://cdn.shopify.com/s/files/1/0772/8853/8270/files/sofi-landings-v2.zip?v=1783272186"
+          curl -fsSL -o site.zip "https://cdn.shopify.com/s/files/1/0772/8853/8270/files/sofi-landings-v2-1.zip?v=1783276079"
           mkdir -p _site
           unzip -q site.zip -d _site
           ls -la _site
